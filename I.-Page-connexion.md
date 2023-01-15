@@ -17,5 +17,5 @@
 * Alors j'accède à mon compte Learn@Home.
 ### Scénario 2 : L'utilisateur se connecte avec des informations d'identification invalides.
 * Étant donné que je suis un utilisateur non connecté et que je suis sur la page de connexion,
-* Lorsque je renseigne une adresse mail et/ou un mot de passe invalides et que je clique sur le bouton `Se connecter`,
+* Lorsque je renseigne une adresse mail et/ou un mot de passe invalide et que je clique sur le bouton `Se connecter`,
 * Alors un message d'erreur m'est adressé et je n'accède pas à mon compte Learn@Home.
