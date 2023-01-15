@@ -12,4 +12,4 @@
 ### Scénario 1 : Prendre connaissance du nombre de messages non lus.
 * Étant donné que je suis un utilisateur connecté et que je suis sur l'une des pages de la plateforme Learn@Home,
 * Lorsque je regarde l'icône `Chat` de la barre de navigation,
-* Alors une notification indique le nombre de messages non lus.
+* Alors une notification m'indique le nombre de messages non lus.
