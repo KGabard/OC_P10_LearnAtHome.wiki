@@ -7,7 +7,7 @@
 * Étant donné que je suis un utilisateur connecté et que je suis sur la page `Chat`,
 * Lorsque je que je clique sur la zone de texte `Rédiger`,
 * Alors je peux rédiger un message puis l'envoyer à un contact.
-### Scénario 2 : Accéder à mon historique de conversation.
+### Scénario 3 : Accéder à mon historique de conversation.
 * Étant donné que je suis un utilisateur connecté et que je suis sur la page `Chat`,
 * Lorsque je clique sur la photo de profil d'un de mes contact,
 * Alors je peux consulter l'historique de notre conversation.
